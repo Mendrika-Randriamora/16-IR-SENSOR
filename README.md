@@ -4,13 +4,13 @@ Carte capteur infrarouge à **16 capteurs TCRT5000** multiplexés via un **CD74H
 
 ## Aperçu
 
-### Face capteurs (dessus)
+### Face capteurs (dessous)
 
-![Face avant de la carte 16-IR-SENSOR](16-IR-SENSOR-1.png)
+![Face bas de la carte 16-IR-SENSOR](16-IR-SENSOR-1.png)
 
-### Face composants (dessous)
+### Face composants (dessus)
 
-![Face arrière de la carte 16-IR-SENSOR](16-IR-SENSOR.png)
+![Face haut de la carte 16-IR-SENSOR](16-IR-SENSOR.png)
 
 ## Présentation du projet
 
